@@ -1,11 +1,7 @@
-import NavBar from "@/components/ui/NavBar";
-import HomePage from "./pages/HomePage";
+import Link from "next/link"
 
 export default function Home(){
   return <div>
-    <main>
-      <NavBar />
-      <HomePage />
-    </main>
+    <h2 className="">This is home page</h2>
   </div>
 }
